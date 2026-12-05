@@ -171,16 +171,16 @@ Date,Heure,Journee,HomeTeam,AwayTeam
 2026-12-20,18:30,Matchday 17,Alaves,Elche
 2026-12-20,21:00,Matchday 17,La Coruna,Real Madrid
 2026-12-21,21:00,Matchday 17,Ath Bilbao,Betis
-2027-01-03,01:00,Matchday 18,Real Madrid,Getafe
-2027-01-03,01:00,Matchday 18,Sociedad,Osasuna
-2027-01-03,01:00,Matchday 18,Levante,Valencia
-2027-01-03,01:00,Matchday 18,Racing Santander,Ath Bilbao
-2027-01-03,01:00,Matchday 18,Malaga,Elche
-2027-01-03,01:00,Matchday 18,Betis,Alaves
-2027-01-03,01:00,Matchday 18,Celta,La Coruna
-2027-01-03,01:00,Matchday 18,Espanol,Barcelona
-2027-01-03,01:00,Matchday 18,Villarreal,Sevilla
-2027-01-03,01:00,Matchday 18,Vallecano,Ath Madrid
+2027-01-02,14:00,Matchday 18,Vallecano,Ath Madrid
+2027-01-02,16:15,Matchday 18,Levante,Valencia
+2027-01-02,18:30,Matchday 18,Sociedad,Osasuna
+2027-01-02,21:00,Matchday 18,Espanol,Barcelona
+2027-01-03,14:00,Matchday 18,Villarreal,Sevilla
+2027-01-03,16:15,Matchday 18,Real Madrid,Getafe
+2027-01-03,18:30,Matchday 18,Racing Santander,Ath Bilbao
+2027-01-03,18:30,Matchday 18,Malaga,Elche
+2027-01-03,21:00,Matchday 18,Celta,La Coruna
+2027-01-04,21:00,Matchday 18,Betis,Alaves
 2027-01-10,01:00,Matchday 19,Ath Bilbao,Villarreal
 2027-01-10,01:00,Matchday 19,Elche,Getafe
 2027-01-10,01:00,Matchday 19,Real Madrid,Levante
