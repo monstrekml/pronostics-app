@@ -1,25 +1,25 @@
 {
   "foot": {
     "premier-league": {
-      "heure": "2026-12-05T23:33:52Z",
+      "heure": "2026-12-06T15:31:19Z",
       "source_resultats": "openfootball + football-data.org",
-      "ajouts_football_data_org": 92,
-      "matchs_joues": 137,
+      "ajouts_football_data_org": 85,
+      "matchs_joues": 130,
       "matchs_au_calendrier": 380,
-      "dernier_resultat": "2026-12-05",
+      "dernier_resultat": "2026-12-03",
       "statut": "ok"
     },
     "la-liga": {
-      "heure": "2026-12-05T23:33:53Z",
+      "heure": "2026-12-06T15:31:20Z",
       "source_resultats": "openfootball + football-data.org",
-      "ajouts_football_data_org": 82,
-      "matchs_joues": 146,
+      "ajouts_football_data_org": 83,
+      "matchs_joues": 147,
       "matchs_au_calendrier": 380,
-      "dernier_resultat": "2026-12-05",
+      "dernier_resultat": "2026-12-06",
       "statut": "ok"
     },
     "ligue-1": {
-      "heure": "2026-12-05T23:33:54Z",
+      "heure": "2026-12-06T15:31:21Z",
       "source_resultats": "openfootball + football-data.org",
       "ajouts_football_data_org": 73,
       "matchs_joues": 114,
@@ -28,26 +28,26 @@
       "statut": "ok"
     }
   },
-  "derniere_execution": "2026-12-05T23:33:57Z",
+  "derniere_execution": "2026-12-06T15:31:24Z",
   "nba": {
-    "heure": "2026-12-05T23:33:55Z",
+    "heure": "2026-12-06T15:31:23Z",
     "statut": "ok",
-    "jours_interroges": 19,
+    "jours_interroges": 20,
     "jours_en_echec": 0,
-    "matchs_total": 14651,
-    "dernier_resultat": "2026-12-04"
+    "matchs_total": 14665,
+    "dernier_resultat": "2026-12-05"
   },
   "cotes": {
-    "heure": "2026-12-05T23:33:56Z",
+    "heure": "2026-12-06T15:31:23Z",
     "premier-league": {
       "statut": "ok",
       "matchs_cotes": 17,
       "noms_non_associes": []
     },
-    "credits_restants": "464",
+    "credits_restants": "460",
     "la-liga": {
       "statut": "ok",
-      "matchs_cotes": 15,
+      "matchs_cotes": 14,
       "noms_non_associes": []
     },
     "ligue-1": {
@@ -60,7 +60,7 @@
       "matchs_cotes": 9,
       "noms_non_associes": []
     },
-    "matchs_archives": 624,
+    "matchs_archives": 626,
     "statut": "ok"
   }
 }
