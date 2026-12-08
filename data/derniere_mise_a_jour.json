@@ -1,7 +1,7 @@
 {
   "foot": {
     "premier-league": {
-      "heure": "2026-12-07T19:00:53Z",
+      "heure": "2026-12-08T05:51:41Z",
       "source_resultats": "openfootball + football-data.org",
       "ajouts_football_data_org": 95,
       "matchs_joues": 140,
@@ -10,16 +10,16 @@
       "statut": "ok"
     },
     "la-liga": {
-      "heure": "2026-12-07T19:00:54Z",
+      "heure": "2026-12-08T05:51:42Z",
       "source_resultats": "openfootball + football-data.org",
-      "ajouts_football_data_org": 86,
-      "matchs_joues": 150,
+      "ajouts_football_data_org": 87,
+      "matchs_joues": 151,
       "matchs_au_calendrier": 380,
-      "dernier_resultat": "2026-12-06",
+      "dernier_resultat": "2026-12-07",
       "statut": "ok"
     },
     "ligue-1": {
-      "heure": "2026-12-07T19:00:56Z",
+      "heure": "2026-12-08T05:51:43Z",
       "source_resultats": "openfootball + football-data.org",
       "ajouts_football_data_org": 76,
       "matchs_joues": 117,
@@ -28,26 +28,26 @@
       "statut": "ok"
     }
   },
-  "derniere_execution": "2026-12-07T19:00:59Z",
+  "derniere_execution": "2026-12-08T05:51:47Z",
   "nba": {
-    "heure": "2026-12-07T19:00:57Z",
+    "heure": "2026-12-08T05:51:45Z",
     "statut": "ok",
-    "jours_interroges": 19,
+    "jours_interroges": 20,
     "jours_en_echec": 0,
-    "matchs_total": 14675,
-    "dernier_resultat": "2026-12-06"
+    "matchs_total": 14678,
+    "dernier_resultat": "2026-12-07"
   },
   "cotes": {
-    "heure": "2026-12-07T19:00:58Z",
+    "heure": "2026-12-08T05:51:46Z",
     "premier-league": {
       "statut": "ok",
       "matchs_cotes": 20,
       "noms_non_associes": []
     },
-    "credits_restants": "452",
+    "credits_restants": "448",
     "la-liga": {
       "statut": "ok",
-      "matchs_cotes": 21,
+      "matchs_cotes": 20,
       "noms_non_associes": []
     },
     "ligue-1": {
@@ -57,7 +57,7 @@
     },
     "nba": {
       "statut": "ok",
-      "matchs_cotes": 6,
+      "matchs_cotes": 2,
       "noms_non_associes": []
     },
     "matchs_archives": 646,
