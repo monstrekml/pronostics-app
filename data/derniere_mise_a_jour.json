@@ -1,7 +1,7 @@
 {
   "foot": {
     "premier-league": {
-      "heure": "2026-12-10T07:13:07Z",
+      "heure": "2026-12-10T22:22:24Z",
       "source_resultats": "openfootball + football-data.org",
       "ajouts_football_data_org": 95,
       "matchs_joues": 140,
@@ -10,7 +10,7 @@
       "statut": "ok"
     },
     "la-liga": {
-      "heure": "2026-12-10T07:13:08Z",
+      "heure": "2026-12-10T22:22:26Z",
       "source_resultats": "openfootball + football-data.org",
       "ajouts_football_data_org": 88,
       "matchs_joues": 152,
@@ -19,7 +19,7 @@
       "statut": "ok"
     },
     "ligue-1": {
-      "heure": "2026-12-10T07:13:09Z",
+      "heure": "2026-12-10T22:22:27Z",
       "source_resultats": "openfootball + football-data.org",
       "ajouts_football_data_org": 76,
       "matchs_joues": 117,
@@ -28,9 +28,9 @@
       "statut": "ok"
     }
   },
-  "derniere_execution": "2026-12-10T07:13:11Z",
+  "derniere_execution": "2026-12-10T22:22:31Z",
   "nba": {
-    "heure": "2026-12-10T07:13:09Z",
+    "heure": "2026-12-10T22:22:29Z",
     "statut": "ok",
     "jours_interroges": 20,
     "jours_en_echec": 0,
@@ -38,13 +38,13 @@
     "dernier_resultat": "2026-12-08"
   },
   "cotes": {
-    "heure": "2026-12-10T07:13:10Z",
+    "heure": "2026-12-10T22:22:30Z",
     "premier-league": {
       "statut": "ok",
       "matchs_cotes": 20,
       "noms_non_associes": []
     },
-    "credits_restants": "432",
+    "credits_restants": "428",
     "la-liga": {
       "statut": "ok",
       "matchs_cotes": 20,
