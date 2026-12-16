@@ -1,25 +1,25 @@
 {
   "foot": {
     "premier-league": {
-      "heure": "2026-12-15T13:31:55Z",
+      "heure": "2026-12-16T02:11:09Z",
       "source_resultats": "openfootball + football-data.org",
-      "ajouts_football_data_org": 104,
-      "matchs_joues": 149,
+      "ajouts_football_data_org": 105,
+      "matchs_joues": 150,
       "matchs_au_calendrier": 380,
-      "dernier_resultat": "2026-12-13",
+      "dernier_resultat": "2026-12-14",
       "statut": "ok"
     },
     "la-liga": {
-      "heure": "2026-12-15T13:31:56Z",
+      "heure": "2026-12-16T02:11:11Z",
       "source_resultats": "openfootball + football-data.org",
-      "ajouts_football_data_org": 97,
-      "matchs_joues": 161,
+      "ajouts_football_data_org": 98,
+      "matchs_joues": 162,
       "matchs_au_calendrier": 380,
-      "dernier_resultat": "2026-12-13",
+      "dernier_resultat": "2026-12-14",
       "statut": "ok"
     },
     "ligue-1": {
-      "heure": "2026-12-15T13:31:57Z",
+      "heure": "2026-12-16T02:11:12Z",
       "source_resultats": "openfootball + football-data.org",
       "ajouts_football_data_org": 85,
       "matchs_joues": 126,
@@ -28,23 +28,23 @@
       "statut": "ok"
     }
   },
-  "derniere_execution": "2026-12-15T13:32:01Z",
+  "derniere_execution": "2026-12-16T02:11:15Z",
   "nba": {
-    "heure": "2026-12-15T13:31:58Z",
+    "heure": "2026-12-16T02:11:13Z",
     "statut": "ok",
     "jours_interroges": 20,
     "jours_en_echec": 0,
-    "matchs_total": 14732,
+    "matchs_total": 14738,
     "dernier_resultat": "2026-12-14"
   },
   "cotes": {
-    "heure": "2026-12-15T13:32:00Z",
+    "heure": "2026-12-16T02:11:14Z",
     "premier-league": {
       "statut": "ok",
       "matchs_cotes": 20,
       "noms_non_associes": []
     },
-    "credits_restants": "392",
+    "credits_restants": "388",
     "la-liga": {
       "statut": "ok",
       "matchs_cotes": 20,
@@ -57,10 +57,10 @@
     },
     "nba": {
       "statut": "ok",
-      "matchs_cotes": 2,
+      "matchs_cotes": 13,
       "noms_non_associes": []
     },
-    "matchs_archives": 716,
+    "matchs_archives": 727,
     "statut": "ok"
   }
 }
