@@ -1,25 +1,25 @@
 {
   "foot": {
     "premier-league": {
-      "heure": "2026-12-19T20:39:59Z",
+      "heure": "2026-12-20T11:56:16Z",
       "source_resultats": "openfootball + football-data.org",
-      "ajouts_football_data_org": 110,
-      "matchs_joues": 155,
+      "ajouts_football_data_org": 105,
+      "matchs_joues": 150,
       "matchs_au_calendrier": 380,
-      "dernier_resultat": "2026-12-19",
+      "dernier_resultat": "2026-12-14",
       "statut": "ok"
     },
     "la-liga": {
-      "heure": "2026-12-19T20:40:00Z",
+      "heure": "2026-12-20T11:56:17Z",
       "source_resultats": "openfootball + football-data.org",
-      "ajouts_football_data_org": 101,
-      "matchs_joues": 165,
+      "ajouts_football_data_org": 102,
+      "matchs_joues": 166,
       "matchs_au_calendrier": 380,
       "dernier_resultat": "2026-12-19",
       "statut": "ok"
     },
     "ligue-1": {
-      "heure": "2026-12-19T20:40:01Z",
+      "heure": "2026-12-20T11:56:18Z",
       "source_resultats": "openfootball + football-data.org",
       "ajouts_football_data_org": 85,
       "matchs_joues": 126,
@@ -28,26 +28,26 @@
       "statut": "ok"
     }
   },
-  "derniere_execution": "2026-12-19T20:40:06Z",
+  "derniere_execution": "2026-12-20T11:56:21Z",
   "nba": {
-    "heure": "2026-12-19T20:40:05Z",
+    "heure": "2026-12-20T11:56:19Z",
     "statut": "ok",
-    "jours_interroges": 19,
+    "jours_interroges": 20,
     "jours_en_echec": 0,
-    "matchs_total": 14763,
-    "dernier_resultat": "2026-12-18"
+    "matchs_total": 14771,
+    "dernier_resultat": "2026-12-19"
   },
   "cotes": {
-    "heure": "2026-12-19T20:40:06Z",
+    "heure": "2026-12-20T11:56:20Z",
     "premier-league": {
       "statut": "ok",
-      "matchs_cotes": 15,
+      "matchs_cotes": 16,
       "noms_non_associes": []
     },
-    "credits_restants": "352",
+    "credits_restants": "348",
     "la-liga": {
       "statut": "ok",
-      "matchs_cotes": 17,
+      "matchs_cotes": 16,
       "noms_non_associes": []
     },
     "ligue-1": {
@@ -57,10 +57,10 @@
     },
     "nba": {
       "statut": "ok",
-      "matchs_cotes": 4,
+      "matchs_cotes": 10,
       "noms_non_associes": []
     },
-    "matchs_archives": 748,
+    "matchs_archives": 759,
     "statut": "ok"
   }
 }
