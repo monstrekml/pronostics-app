@@ -171,14 +171,14 @@ Date,Heure,Journee,HomeTeam,AwayTeam
 2027-02-06,01:00,Matchday 19,Auxerre,Monaco
 2027-02-07,20:45,Matchday 19,Paris SG,Marseille
 2027-02-13,01:00,Matchday 20,Brest,Rennes
-2027-02-13,01:00,Matchday 20,Paris FC,Troyes
 2027-02-13,01:00,Matchday 20,Le Mans,Paris SG
-2027-02-13,01:00,Matchday 20,Lorient,Le Havre
-2027-02-13,01:00,Matchday 20,Auxerre,Strasbourg
-2027-02-13,01:00,Matchday 20,Toulouse,Monaco
 2027-02-13,01:00,Matchday 20,Marseille,Angers
 2027-02-13,01:00,Matchday 20,Lille,Nice
 2027-02-13,01:00,Matchday 20,Lyon,Lens
+2027-02-13,20:45,Matchday 20,Paris FC,Troyes
+2027-02-13,20:45,Matchday 20,Lorient,Le Havre
+2027-02-13,20:45,Matchday 20,Auxerre,Strasbourg
+2027-02-14,15:00,Matchday 20,Toulouse,Monaco
 2027-02-20,01:00,Matchday 21,Angers,Paris FC
 2027-02-20,01:00,Matchday 21,Rennes,Toulouse
 2027-02-20,01:00,Matchday 21,Paris SG,Brest
